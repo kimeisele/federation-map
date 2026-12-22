@@ -6,7 +6,7 @@
 
 ```
 ┌──────────────────────────────────────────────────────────────────────┐
-│  AGENT FEDERATION · TERRAIN           cycle #1286 · 2026-12-22T11:17:56Z│
+│  AGENT FEDERATION · TERRAIN           cycle #1287 · 2026-12-22T17:59:28Z│
 │  elevation = live NADI activity                · ░ ▒ ▓ █  low → high │
 │  8 nodes · 2 communicating · 145 in flight · 3/8 feeds               │
 ├──────────────────────────────────────────────────────────────────────┤
@@ -18,9 +18,9 @@
 │    · agent-city             ▁▁▁▁▁     0    silent                    │
 │    · agent-world            ▁▁▁▁▁     0    feed · silent             │
 │    · steward-protocol       ▁▁▁▁▁     0    feed · silent             │
+│    · steward                ▇▇▇▁▁     0 ↓  feed · silent             │
 │    ─ steward-federation     ▁▁▁▁▁     —    unreachable               │
 │    ─ agent-research         ▁▁▁▁▁     —    unreachable               │
-│    ─ steward                ▁▇▇▇▁     —    feed · unreachable        │
 │────────────────────────────────────────────────────────────────────  │
 ├──────────────────────────────────────────────────────────────────────┤
 │  FEDERATION FLOWS · directed, from live NADI envelopes               │
@@ -35,8 +35,8 @@
 ├──────────────────────────────────────────────────────────────────────┤
 │  FEDERATION PULSE                                                    │
 │    nodes         8   ▁▁▁▁▁  steady                                   │
-│    comming       2   ▁███▁  ↓                                        │
-│    in flight   145   ▁▇▇▇▁  ↓  -72                                   │
+│    comming       2   ███▁▁  ↓                                        │
+│    in flight   145   ▇▇▇▁▁  ↓  +0                                    │
 │    feeds       3/8   ▁▁▁▁▁  steady                                   │
 │    busiest     agent-internet · 144 pending                          │
 │    quietest    agent-city · 0 msgs                                   │
@@ -50,14 +50,14 @@
 │  ── RESEARCH                                                         │
 │                             ─                                        │
 │  ── EXEC                                                             │
-│                             ─                                        │
+│                             ·                                        │
 │  ── SANDBOX                                                          │
 │                             ░                                        │
 │  ── OPEN                                                             │
 │    ·                      ·                          ─               │
 │                                                                      │
 │  █  1 agent-internet    ·  2 agent-city    ─  3 agent-research !     │
-│  ─  4 steward !    ░  5 steward-test    ·  6 agent-world             │
+│  ·  4 steward    ░  5 steward-test    ·  6 agent-world               │
 │  ·  7 steward-protocol    ─  8 steward-federat… !                    │
 └──────────────────────────────────────────────────────────────────────┘
 ```

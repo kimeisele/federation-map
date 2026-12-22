@@ -8,7 +8,7 @@
     "agent-internet>steward-protocol": 18,
     "agent-internet>steward-test": 19
   },
-  "generated_at": "2026-12-22T11:17:56Z",
+  "generated_at": "2026-12-22T17:59:28Z",
   "nodes": {
     "agent-city": {
       "capabilities": [
@@ -118,22 +118,25 @@
         "task_execution"
       ],
       "depth": 0,
-      "depth_bin": -1,
+      "depth_bin": 0,
       "flow_sources": [],
       "flow_targets": {},
       "has_authority_feed": true,
       "layer": "node",
       "node_name": "steward",
-      "outbox_reachable": false,
+      "outbox_reachable": true,
       "repo_id": "kimeisele/steward",
       "role": "EXECUTION",
-      "status": "UNREACHABLE"
+      "status": "ACTIVE"
     },
     "steward-federation": {
       "capabilities": [
         "federation-relay",
+        "federation_relay",
+        "mailbox_routing",
         "message-bus",
-        "nadi-hub"
+        "nadi-hub",
+        "nadi_hub"
       ],
       "depth": 0,
       "depth_bin": -1,
