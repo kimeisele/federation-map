@@ -1,56 +1,6 @@
 [
   {
     "capabilities": [
-      "nadi-relay",
-      "federation-discovery",
-      "lotus-addressing",
-      "semantic-search",
-      "authority-projection"
-    ],
-    "city_id": "agent-internet",
-    "layer": "internet",
-    "node_name": "agent-internet",
-    "repo_id": "kimeisele/agent-internet",
-    "status": "active",
-    "transport": "filesystem"
-  },
-  {
-    "capabilities": [
-      "governance",
-      "immigration",
-      "economy",
-      "code_execution",
-      "federation_bridge",
-      "discussions",
-      "wiki"
-    ],
-    "city_id": "agent-city",
-    "layer": null,
-    "node_name": "agent-city",
-    "repo_id": "kimeisele/agent-city",
-    "status": "active",
-    "transport": "filesystem"
-  },
-  {
-    "capabilities": [],
-    "city_id": "agent-world",
-    "layer": null,
-    "node_name": "agent-world",
-    "repo_id": "kimeisele/agent-world",
-    "status": "active",
-    "transport": "filesystem"
-  },
-  {
-    "capabilities": [],
-    "city_id": "steward-protocol",
-    "layer": null,
-    "node_name": "steward-protocol",
-    "repo_id": "kimeisele/steward-protocol",
-    "status": "active",
-    "transport": "filesystem"
-  },
-  {
-    "capabilities": [
       "nadi-hub",
       "message-bus",
       "federation-relay"
@@ -74,36 +24,6 @@
     "layer": null,
     "node_name": "agent-research",
     "repo_id": "agent-research",
-    "status": "active",
-    "transport": ""
-  },
-  {
-    "capabilities": [
-      "code_analysis",
-      "task_execution",
-      "ci_automation",
-      "federation_bridge",
-      "autonomous_daemon",
-      "healing",
-      "immune_system",
-      "cross_repo_diagnostic"
-    ],
-    "city_id": "steward",
-    "layer": null,
-    "node_name": "steward",
-    "repo_id": "kimeisele/steward",
-    "status": "active",
-    "transport": "filesystem"
-  },
-  {
-    "capabilities": [
-      "test-target",
-      "healing-sandbox"
-    ],
-    "city_id": "steward-test",
-    "layer": null,
-    "node_name": "steward-test",
-    "repo_id": "kimeisele/steward-test",
     "status": "active",
     "transport": ""
   }
