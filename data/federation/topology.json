@@ -1,7 +1,89 @@
 {
-  "flows": {},
-  "generated_at": "2026-12-26T14:14:14Z",
+  "flows": {
+    "agent-internet>agent-city": 18,
+    "agent-internet>agent-research": 19,
+    "agent-internet>agent-world": 18,
+    "agent-internet>steward": 34,
+    "agent-internet>steward-federation": 18,
+    "agent-internet>steward-protocol": 18,
+    "agent-internet>steward-test": 19,
+    "steward>agent-city": 4,
+    "steward>agent-internet": 4,
+    "steward>agent-music": 4,
+    "steward>agent-red-team": 4,
+    "steward>agent-research": 4,
+    "steward>agent-template": 4,
+    "steward>agent-template-proof-node-01": 4,
+    "steward>agent-village": 4,
+    "steward>agent-world": 4,
+    "steward>federation-hq": 4,
+    "steward>hermes-sankhya-25": 4,
+    "steward>steward": 4,
+    "steward>steward-federation": 4,
+    "steward>steward-gateway": 4,
+    "steward>steward-herald": 4,
+    "steward>steward-protocol": 4,
+    "steward>steward-test": 4
+  },
+  "generated_at": "2026-12-26T18:54:24Z",
   "nodes": {
+    "agent-city": {
+      "capabilities": [
+        "city_governance",
+        "code_execution",
+        "discussions",
+        "economy",
+        "federation_bridge",
+        "federation_relay",
+        "governance",
+        "heartbeat_observer",
+        "immigration",
+        "multi_agent_runtime",
+        "wiki",
+        "wiki_publishing"
+      ],
+      "depth": 0,
+      "depth_bin": 0,
+      "flow_sources": [],
+      "flow_targets": {},
+      "has_authority_feed": false,
+      "layer": "node",
+      "node_name": "agent-city",
+      "outbox_reachable": true,
+      "repo_id": "kimeisele/agent-city",
+      "role": "GOVERNANCE",
+      "status": "ACTIVE"
+    },
+    "agent-internet": {
+      "capabilities": [
+        "authority-projection",
+        "federation-discovery",
+        "lotus-addressing",
+        "nadi-relay",
+        "semantic-search"
+      ],
+      "depth": 144,
+      "depth_bin": 4,
+      "flow_sources": [
+        "agent-internet"
+      ],
+      "flow_targets": {
+        "agent-city": 18,
+        "agent-research": 19,
+        "agent-world": 18,
+        "steward": 34,
+        "steward-federation": 18,
+        "steward-protocol": 18,
+        "steward-test": 19
+      },
+      "has_authority_feed": false,
+      "layer": "internet",
+      "node_name": "agent-internet",
+      "outbox_reachable": true,
+      "repo_id": "kimeisele/agent-internet",
+      "role": "RELAY",
+      "status": "ACTIVE"
+    },
     "agent-research": {
       "capabilities": [
         "cross_domain_analysis",
@@ -21,6 +103,68 @@
       "repo_id": "agent-research",
       "role": "RESEARCH",
       "status": "UNREACHABLE"
+    },
+    "agent-world": {
+      "capabilities": [
+        "authority-projection",
+        "federation-registry",
+        "role-assignment",
+        "world-governance"
+      ],
+      "depth": 0,
+      "depth_bin": 0,
+      "flow_sources": [],
+      "flow_targets": {},
+      "has_authority_feed": true,
+      "layer": "node",
+      "node_name": "agent-world",
+      "outbox_reachable": true,
+      "repo_id": "kimeisele/agent-world",
+      "role": "GENERIC",
+      "status": "ACTIVE"
+    },
+    "steward": {
+      "capabilities": [
+        "autonomous_daemon",
+        "ci_automation",
+        "code_analysis",
+        "cross_repo_diagnostic",
+        "federation_bridge",
+        "healing",
+        "immune_system",
+        "task_execution"
+      ],
+      "depth": 68,
+      "depth_bin": 4,
+      "flow_sources": [
+        "ag_d62ab2766750b46f"
+      ],
+      "flow_targets": {
+        "agent-city": 4,
+        "agent-internet": 4,
+        "agent-music": 4,
+        "agent-red-team": 4,
+        "agent-research": 4,
+        "agent-template": 4,
+        "agent-template-proof-node-01": 4,
+        "agent-village": 4,
+        "agent-world": 4,
+        "federation-hq": 4,
+        "hermes-sankhya-25": 4,
+        "steward": 4,
+        "steward-federation": 4,
+        "steward-gateway": 4,
+        "steward-herald": 4,
+        "steward-protocol": 4,
+        "steward-test": 4
+      },
+      "has_authority_feed": true,
+      "layer": "node",
+      "node_name": "steward",
+      "outbox_reachable": true,
+      "repo_id": "kimeisele/steward",
+      "role": "EXECUTION",
+      "status": "ACTIVE"
     },
     "steward-federation": {
       "capabilities": [
@@ -42,12 +186,53 @@
       "repo_id": "kimeisele/steward-federation",
       "role": "GENERIC",
       "status": "UNREACHABLE"
+    },
+    "steward-protocol": {
+      "capabilities": [
+        "authority-projection",
+        "kernel-verification",
+        "protocol-governance",
+        "substrate-runtime"
+      ],
+      "depth": 0,
+      "depth_bin": 0,
+      "flow_sources": [],
+      "flow_targets": {},
+      "has_authority_feed": true,
+      "layer": "node",
+      "node_name": "steward-protocol",
+      "outbox_reachable": true,
+      "repo_id": "kimeisele/steward-protocol",
+      "role": "GENERIC",
+      "status": "ACTIVE"
+    },
+    "steward-test": {
+      "capabilities": [
+        "chaos_emitter",
+        "federation_relay",
+        "healing-sandbox",
+        "test-target",
+        "testing"
+      ],
+      "depth": 1,
+      "depth_bin": 1,
+      "flow_sources": [
+        "steward-test"
+      ],
+      "flow_targets": {},
+      "has_authority_feed": false,
+      "layer": "node",
+      "node_name": "steward-test",
+      "outbox_reachable": true,
+      "repo_id": "kimeisele/steward-test",
+      "role": "TEMPLATE",
+      "status": "ACTIVE"
     }
   },
   "summary": {
-    "communicating": 0,
-    "feeds": 0,
-    "in_flight": 0,
-    "total_nodes": 2
+    "communicating": 3,
+    "feeds": 3,
+    "in_flight": 213,
+    "total_nodes": 8
   }
 }
